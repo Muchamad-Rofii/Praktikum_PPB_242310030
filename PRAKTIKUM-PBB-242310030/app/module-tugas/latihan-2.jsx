@@ -1,0 +1,2 @@
+export { default } from "@/components/module-latihan/latihan-2/index.jsx";
+
